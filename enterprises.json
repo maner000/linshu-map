@@ -1,93 +1,1458 @@
 [
-  {"id":1,"name":"山东盛合食品有限公司","address":"临沭县经济开发区青石路以西、工贸路以北交汇处","lng":118.56412,"lat":34.930888,"industry":"食品","tags":["规上企业"],"description":"禽类屠宰","output25":386073.9,"tax25":1489.079877,"products":"","contact":""},
-  {"id":2,"name":"金沂蒙集团有限公司","address":"临沭县兴大西街99号","lng":118.587537,"lat":34.914614,"industry":"化工化肥","tags":["规上企业"],"description":"有机化学原料制造","output25":360350.2,"tax25":2117.153483,"products":"","contact":""},
-  {"id":3,"name":"金正大生态工程集团股份有限公司","address":"临沭县经济开发区兴大西街19号","lng":118.613807,"lat":34.912725,"industry":"化工化肥","tags":["规上企业"],"description":"复混肥制造","output25":334394.7,"tax25":6505.408456,"products":"","contact":""},
-  {"id":4,"name":"临沂金正阳管业有限公司","address":"临沭经济开发区兴福街（滨海路西首）","lng":118.5873,"lat":34.923821,"industry":"新能源新材料","tags":["规上企业"],"description":"钢管制造","output25":265024.169,"tax25":613.117719,"products":"","contact":""},
-  {"id":5,"name":"山东金宝诚管业有限公司","address":"临沭县郑山街道常林西大街116号","lng":118.600545,"lat":34.933073,"industry":"新能源新材料","tags":["规上企业"],"description":"钢管制造","output25":152853.996,"tax25":311.918452,"products":"","contact":""},
-  {"id":6,"name":"山东中泽凯能源有限公司","address":"临沭县正源路新天广场小区C号楼101","lng":null,"lat":null,"industry":"黑色金属冶炼和压延加工","tags":["规上企业"],"description":"无缝钢管生产","output25":107898.83,"tax25":886.060391,"products":"","contact":""},
-  {"id":7,"name":"临沂瑞和食品有限公司","address":"临沭县郑山街道正持大道6号","lng":118.573395,"lat":34.939873,"industry":"食品","tags":["规上企业"],"description":"禽类屠宰制造","output25":103920.863,"tax25":338.139599,"products":"","contact":""},
-  {"id":8,"name":"道依茨法尔机械有限公司","address":"临沭县经济开发区（山东常林高端装备制造产业园）","lng":118.584575,"lat":34.932525,"industry":"机械、设备制造","tags":["规上企业"],"description":"机械化农业及园艺机具制造","output25":78351.7,"tax25":383.107044,"products":"","contact":""},
-  {"id":9,"name":"永冠新材料科技（山东）有限公司","address":"临沭县郑山街道兴业街888号","lng":118.581098,"lat":34.925365,"industry":"橡胶和塑料制品","tags":["规上企业"],"description":"塑料薄膜制造","output25":59220.7,"tax25":223.246954,"products":"","contact":""},
-  {"id":10,"name":"山东山田新材科研有限公司","address":"临沭县泰安路中段","lng":118.619207,"lat":34.890616,"industry":"新能源新材料","tags":["规上企业"],"description":"电子专用材料制造","output25":52842.76,"tax25":219.050556,"products":"","contact":""},
-  {"id":11,"name":"山东金沂蒙生态肥业有限公司","address":"临沭县郑山街道兴福街777号","lng":118.58174,"lat":34.915407,"industry":"化工化肥","tags":["规上企业"],"description":"复合肥复混肥生产","output25":51166.3,"tax25":971.686512,"products":"","contact":""},
-  {"id":12,"name":"山东常林铸业有限公司","address":"临沭县常林西大街112号","lng":118.609604,"lat":34.91626,"industry":"机械、设备制造","tags":["规上企业"],"description":"黑色金属铸造","output25":44247.679,"tax25":918.124592,"products":"","contact":""},
-  {"id":13,"name":"临沭佳坤能源材料有限公司","address":"临沭县经济开发区兴业街","lng":118.578553,"lat":34.929102,"industry":"新能源新材料","tags":["规上企业"],"description":"碳化硅微粉生产","output25":38919.7,"tax25":427.590969,"products":"","contact":""},
-  {"id":14,"name":"临沂明亮金属材料有限公司","address":"临沭县常林西大街77号","lng":118.595034,"lat":34.930889,"industry":"新能源新材料","tags":["规上企业"],"description":"铝型材生产","output25":33118.6,"tax25":49.214736,"products":"","contact":""},
-  {"id":15,"name":"山东中润液压机械有限公司","address":"临沭县常林西大街112号","lng":118.611217,"lat":34.922839,"industry":"机械、设备制造","tags":["规上企业"],"description":"液压件制造","output25":32455.828,"tax25":451.146814,"products":"","contact":""},
-  {"id":16,"name":"山东三兴食品有限公司","address":"临沭县经济开发区青石路南首","lng":118.567175,"lat":34.892308,"industry":"食品","tags":["规上企业"],"description":"脱水蒜片制造","output25":32283.2,"tax25":1088.800509,"products":"","contact":""},
-  {"id":17,"name":"临沂市金明寓建筑科技有限公司","address":"临沭县滨海西街西首","lng":118.569636,"lat":34.924287,"industry":"机械、设备制造","tags":["规上企业"],"description":"金属结构制造","output25":32041.5,"tax25":264.911276,"products":"","contact":""},
-  {"id":18,"name":"临沂金朗化工有限公司","address":"临沭县经济开发区兴大西街19号","lng":118.613807,"lat":34.912725,"industry":"化工化肥","tags":["规上企业"],"description":"化学农药制造","output25":31900.18,"tax25":629.90145,"products":"","contact":""},
-  {"id":19,"name":"力士德工程机械股份有限公司","address":"临沭县常林西大街112号","lng":118.610175,"lat":34.923425,"industry":"机械、设备制造","tags":["规上企业"],"description":"挖掘机制造","output25":29994.1,"tax25":725.102759,"products":"","contact":""},
-  {"id":20,"name":"山东戴克新材料有限公司","address":"临沭县经济开发区青石路东侧","lng":118.567202,"lat":34.913206,"industry":"化工化肥","tags":["规上企业"],"description":"有机化学原料制造","output25":27795.013,"tax25":1661.478102,"products":"","contact":""},
-  {"id":21,"name":"山东齐丰农业科技有限公司","address":"临沭县青石路与广场街交叉口东360米","lng":118.569921,"lat":34.905478,"industry":"化工化肥","tags":["规上企业"],"description":"复混肥料生产","output25":27465.344,"tax25":563.975312,"products":"","contact":""},
-  {"id":22,"name":"临沭县华盛化工有限公司","address":"临沭县经济开发区兴福街西首","lng":118.575425,"lat":34.916885,"industry":"化工化肥","tags":["规上企业"],"description":"有机化学原料制造","output25":27107.3,"tax25":1625.92341,"products":"","contact":""},
-  {"id":23,"name":"临沂市科翰硅制品有限公司","address":"临沭县经济开发区兴大西街与金牛路交汇处西50米路南","lng":118.572225,"lat":34.909775,"industry":"化工化肥","tags":["规上企业"],"description":"硅溶胶生产","output25":25996.21,"tax25":183.277756,"products":"","contact":""},
-  {"id":24,"name":"临沭中裕燃气有限公司","address":"临沭县经济开发区兴业街","lng":118.574314,"lat":34.92875,"industry":"电力、热力、燃气生产和供应","tags":["规上企业"],"description":"天然气供应","output25":25104.38,"tax25":1804.704422,"products":"","contact":""},
-  {"id":25,"name":"山东艺达环保科技有限公司","address":"临沭县经济开发区金兴路6号","lng":118.598225,"lat":34.915975,"industry":"造纸和纸制品制造业","tags":["规上企业"],"description":"纸箱制造","output25":24599.747,"tax25":150.136201,"products":"","contact":""},
-  {"id":26,"name":"山东中新农业发展有限公司","address":"临沭县兴福街9号","lng":118.578705,"lat":34.922368,"industry":"化工化肥","tags":["规上企业"],"description":"有机肥制造","output25":22926.1,"tax25":55.640627,"products":"","contact":""},
-  {"id":27,"name":"临沂顺运丰金属制品有限公司","address":"临沭县滨海路西首1号","lng":118.57989,"lat":34.92569,"industry":"新能源新材料","tags":["规上企业"],"description":"合金钢管制造","output25":22877.878,"tax25":60.987226,"products":"","contact":""},
-  {"id":28,"name":"山东信科环化有限责任公司","address":"临沭县城西工业区","lng":118.582709,"lat":34.903053,"industry":"化工化肥","tags":["规上企业"],"description":"无机盐制造","output25":22394.1,"tax25":488.388122,"products":"","contact":""},
-  {"id":29,"name":"邦弗特（山东）新材料有限公司","address":"临沭县青石路与兴大西街交汇处","lng":118.569543,"lat":34.907842,"industry":"化工化肥","tags":["规上企业"],"description":"树脂及涂料生产","output25":21259.665,"tax25":731.602047,"products":"","contact":""},
-  {"id":30,"name":"临沂鹏科金属科技有限公司","address":"临沭县经济开发区化工园区朝阳街西首","lng":118.575308,"lat":34.901641,"industry":"化工化肥","tags":["规上企业"],"description":"催化剂生产","output25":20630.98,"tax25":396.744077,"products":"","contact":""},
-  {"id":31,"name":"山东金秋园田生物科技有限公司","address":"临沭县经济开发区（具体门牌待核实）","lng":null,"lat":null,"industry":"化工化肥","tags":["规上企业"],"description":"肥料制造","output25":20358.6,"tax25":75.377339,"products":"","contact":""},
-  {"id":32,"name":"山东万华塑编有限公司","address":"临沭县经济开发区兴业街与金水路交汇处西100米","lng":118.5828,"lat":34.928088,"industry":"新能源新材料","tags":["规上企业"],"description":"塑料丝绳及编织品制造","output25":19403.2,"tax25":326.673698,"products":"","contact":""},
-  {"id":33,"name":"山东省保利来日化科技有限公司","address":"临沭县朝阳街西段路南","lng":118.579673,"lat":34.899086,"industry":"化工化肥","tags":["规上企业"],"description":"气雾杀虫剂制造","output25":19251.08,"tax25":187.281674,"products":"","contact":""},
-  {"id":34,"name":"山东科翰硅源新材料有限公司","address":"临沭县兴大西街南侧","lng":118.572321,"lat":34.908461,"industry":"化工化肥","tags":["规上企业"],"description":"电子元器件辅助材料制造","output25":18886.94,"tax25":1310.997374,"products":"","contact":""},
-  {"id":35,"name":"山东兴大食品集团有限公司","address":"临沭县兴大东街9号","lng":118.603881,"lat":34.913398,"industry":"食品","tags":["规上企业"],"description":"脱水蔬菜生产","output25":18768.601,"tax25":1285.797175,"products":"","contact":""},
-  {"id":36,"name":"临沂市中奥食品有限公司","address":"临沭县经济开发区滨海西街","lng":118.599844,"lat":34.916912,"industry":"食品","tags":["规上企业"],"description":"鸡鸭鹅屠宰加工","output25":18589.6,"tax25":75.461827,"products":"","contact":""},
-  {"id":37,"name":"临沭奥德燃气有限公司","address":"临沭县郑山镇郑山街","lng":118.614096,"lat":34.946312,"industry":"电力、热力、燃气生产和供应","tags":["规上企业"],"description":"天然气生产和供应业","output25":18442.2,"tax25":559.32582,"products":"","contact":""},
-  {"id":38,"name":"临沭县供热服务有限公司","address":"临沭县经济开发区青云山路南首1号","lng":118.615475,"lat":34.897875,"industry":"电力、热力、燃气生产和供应","tags":["规上企业"],"description":"热电联产","output25":18064.122,"tax25":1012.350884,"products":"","contact":""},
-  {"id":39,"name":"山东正为新材料科技有限公司","address":"临沭县经济开发区青石路9号","lng":118.567062,"lat":34.91947,"industry":"化工化肥","tags":["规上企业"],"description":"硅酮胶制造","output25":18048.62,"tax25":181.973471,"products":"","contact":""},
-  {"id":40,"name":"山东戴克生物科技有限公司","address":"临沭县经济开发区朝阳街","lng":118.595837,"lat":34.899375,"industry":"化工化肥","tags":["规上企业"],"description":"咪唑及衍生物生产","output25":17198.1,"tax25":843.192919,"products":"","contact":""},
-  {"id":41,"name":"临沭县顺康食品有限公司","address":"临沭县金兴路与兴大西街交叉口北180米","lng":118.598741,"lat":34.91388,"industry":"食品","tags":["规上企业"],"description":"生猪屠宰","output25":16880.367,"tax25":114.840657,"products":"","contact":""},
-  {"id":42,"name":"临沂鲁美达工艺品有限公司","address":"临沭县特色工艺品园区","lng":118.657315,"lat":34.946041,"industry":"文教、工美制造业","tags":["规上企业"],"description":"编织工艺品制造","output25":16721.8,"tax25":310.067974,"products":"","contact":""},
-  {"id":43,"name":"临沂森湖彩化科技有限公司","address":"临沭县经济开发区青石路与兴大西街交汇处东南350米","lng":118.571025,"lat":34.906575,"industry":"化工化肥","tags":["规上企业"],"description":"颜料制造","output25":16278.806,"tax25":740.748575,"products":"","contact":""},
-  {"id":44,"name":"百事食品（山东）有限公司","address":"临沭县经济开发区正持大道1号","lng":118.569575,"lat":34.941375,"industry":"食品","tags":["规上企业"],"description":"薯片生产","output25":15433.174,"tax25":379.294154,"products":"","contact":""},
-  {"id":45,"name":"临沭晴朗工艺品有限公司","address":"临沭县郑山街道北沟头村","lng":118.658577,"lat":34.943348,"industry":"文教、工美制造业","tags":["规上企业"],"description":"天然植物纤维编织","output25":14967.3,"tax25":412.206222,"products":"","contact":""},
-  {"id":46,"name":"山东丰倍得生物科技有限公司","address":"临沭县经济开发区朝阳街与青云山路交汇处","lng":118.6159,"lat":34.89985,"industry":"化工化肥","tags":["规上企业"],"description":"叶面肥生产","output25":13355.11,"tax25":251.252065,"products":"","contact":""},
-  {"id":47,"name":"山东福瑞达生物科技有限公司","address":"临沭县经济开发区兴福街789号","lng":118.589129,"lat":34.921153,"industry":"化工化肥","tags":["规上企业"],"description":"生物防腐剂制造","output25":13024.493,"tax25":604.979439,"products":"","contact":""},
-  {"id":48,"name":"山东百世通管业有限公司","address":"临沭县郑山街道兴业街与金水路交汇西200米","lng":118.580668,"lat":34.92888,"industry":"橡胶和塑料制品","tags":["规上企业"],"description":"PE管材制造","output25":12146.9,"tax25":123.341783,"products":"","contact":""},
-  {"id":49,"name":"山东大茂生态肥业有限公司","address":"临沭县南环街与青石路交汇处","lng":118.567664,"lat":34.90545,"industry":"化工化肥","tags":["规上企业"],"description":"化肥生产","output25":10364.7,"tax25":46.218259,"products":"","contact":""},
-  {"id":50,"name":"山东中临钢结构工程有限公司","address":"临沭县常林西大街与腾飞路交叉口东北200米","lng":118.605682,"lat":34.9324,"industry":"机械、设备制造","tags":["规上企业"],"description":"金属结构制造","output25":10227.24,"tax25":48.607617,"products":"","contact":""},
-  {"id":51,"name":"临沭多多塑料制品有限公司","address":"临沭县经济开发区大韩庄村东","lng":118.600575,"lat":34.914764,"industry":"新能源新材料","tags":["规上企业"],"description":"塑编布加工","output25":10159.27,"tax25":121.33858,"products":"","contact":""},
-  {"id":52,"name":"山东聚乐新材料科技有限公司","address":"临沭县经济开发区朝阳街77号","lng":118.592664,"lat":34.899778,"industry":"化工化肥","tags":["规上企业"],"description":"润滑剂制造","output25":10146.597,"tax25":314.410255,"products":"","contact":""},
-  {"id":53,"name":"富朗（中国）生物科技有限公司","address":"临沭县经济开发区兴大西街19号","lng":118.613807,"lat":34.912725,"industry":"化工化肥","tags":["规上企业"],"description":"有机肥制造","output25":9819.832,"tax25":191.125582,"products":"","contact":""},
-  {"id":54,"name":"山东米娅文化用品有限公司","address":"临沭县经济开发区兴业街与金茂路交汇处","lng":118.589352,"lat":34.927459,"industry":"化工化肥","tags":["规上企业"],"description":"工艺美术颜料制造","output25":9498.3,"tax25":368.466047,"products":"","contact":""},
-  {"id":55,"name":"临沂金铭工程科技有限公司","address":"临沭县经济开发区常林西大街111号","lng":118.586101,"lat":34.926825,"industry":"机械、设备制造","tags":["规上企业"],"description":"钢结构加工","output25":9158.3,"tax25":101.985234,"products":"","contact":""},
-  {"id":56,"name":"山东卡特重工机械有限公司","address":"临沭县经济开发区兴大西街","lng":118.606154,"lat":34.910434,"industry":"机械、设备制造","tags":["规上企业"],"description":"装载机制造","output25":9033.8,"tax25":330.458969,"products":"","contact":""},
-  {"id":57,"name":"临沭县益兴供汽维修服务有限公司","address":"临沭县经济开发区兴业街众创空间","lng":118.586101,"lat":34.926825,"industry":"电力、热力、燃气生产和供应","tags":["规上企业"],"description":"热力生产和供应","output25":8880.5,"tax25":21.860971,"products":"","contact":""},
-  {"id":58,"name":"临沂照兴工艺品有限公司","address":"临沭县327国道以北（特色工艺品园区）","lng":118.657492,"lat":34.944194,"industry":"文教、工美制造业","tags":["规上企业"],"description":"植物纤维工艺品制造","output25":8791.21,"tax25":518.370326,"products":"","contact":""},
-  {"id":59,"name":"山东沂蒙老区酒业有限公司","address":"临沭县城西工业园","lng":118.558165,"lat":34.906091,"industry":"食品","tags":["规上企业"],"description":"白酒生产","output25":8697.839,"tax25":4002.099543,"products":"","contact":""},
-  {"id":60,"name":"山东海佑福瑞达制药有限公司","address":"临沭县郑山街道兴福街666号","lng":118.589631,"lat":34.917461,"industry":"化工化肥","tags":["规上企业"],"description":"原料药生产","output25":8613.737,"tax25":268.519118,"products":"","contact":""},
-  {"id":61,"name":"山东双俊机械设备制造有限公司","address":"临沭县经济开发区常林西大街以南、金茂路以西1号楼101","lng":118.592806,"lat":34.931177,"industry":"#N/A","tags":["规上企业"],"description":"金属加工机械制造","output25":8377.7,"tax25":30.097214,"products":"","contact":""},
-  {"id":62,"name":"君泽精密机械（山东）有限公司","address":"临沭县常林西大街112号","lng":118.607999,"lat":34.923351,"industry":"机械、设备制造","tags":["规上企业"],"description":"液压动力机械元件制造","output25":8241.473,"tax25":136.487671,"products":"","contact":""},
-  {"id":63,"name":"临沂格莱普园林机械有限公司","address":"临沭经济开发区常林西大街与金茂路交汇处向西300米","lng":118.589191,"lat":34.931675,"industry":"机械、设备制造","tags":["规上企业"],"description":"园林机械制造","output25":8191.535,"tax25":83.840243,"products":"","contact":""},
-  {"id":64,"name":"山东蓝固新材料科技有限公司","address":"临沭县经济开发区兴福街18号","lng":null,"lat":null,"industry":"化工化肥","tags":["规上企业"],"description":"硅酮胶制造","output25":7845.173,"tax25":114.141614,"products":"","contact":""},
-  {"id":65,"name":"山东永鑫搪瓷有限公司","address":"临沭县常林西大街","lng":null,"lat":null,"industry":"文教、工美制造业","tags":["规上企业"],"description":"搪瓷工艺品制造","output25":7572.9,"tax25":238.084683,"products":"","contact":""},
-  {"id":66,"name":"临沂新宝城钢结构有限公司","address":"临沭县郑山街道常林大街103号","lng":118.597208,"lat":34.9318,"industry":"黑色金属冶炼和压延加工","tags":["规上企业"],"description":"金属结构制造","output25":7568.615,"tax25":194.588009,"products":"","contact":""},
-  {"id":67,"name":"山东华诺日化有限公司","address":"临沭县经济开发区化工产业园（兴大西街西段）","lng":118.595498,"lat":34.91285,"industry":"化工化肥","tags":["规上企业"],"description":"肥皂制造","output25":7523.3,"tax25":59.201261,"products":"","contact":""},
-  {"id":68,"name":"临沭县正大食品有限公司","address":"临沭县郑山街道驻地（原郑山镇驻地）","lng":118.604375,"lat":34.936425,"industry":"食品","tags":["规上企业"],"description":"牲畜屠宰","output25":7443.06,"tax25":34.472183,"products":"","contact":""},
-  {"id":69,"name":"山东光汉新材料有限公司","address":"临沭县经济开发区兴福街18号","lng":null,"lat":null,"industry":"化工化肥","tags":["规上企业"],"description":"涂料制造","output25":7358.1,"tax25":268.2174,"products":"","contact":""},
-  {"id":70,"name":"山东贯天下生物科技有限公司","address":"临沭经济开发区兴福街1号","lng":118.592654,"lat":34.919079,"industry":"食品","tags":["规上企业"],"description":"保健食品制造","output25":7330.25,"tax25":205.496977,"products":"","contact":""},
-  {"id":71,"name":"山东东泰包装有限公司","address":"临沭县金柳路与兴大西街交叉口南280米","lng":118.611759,"lat":34.908825,"industry":"造纸和纸制品制造业","tags":["规上企业"],"description":"纸箱纸盒制造","output25":6839.673,"tax25":70.823811,"products":"","contact":""},
-  {"id":72,"name":"隆固生物科技有限公司","address":"临沭县经济开发区兴大西街119号","lng":118.569813,"lat":34.910327,"industry":"化工化肥","tags":["规上企业"],"description":"有机化学原料制造","output25":6750.1,"tax25":193.61442,"products":"","contact":""},
-  {"id":73,"name":"临沭美艺工艺品有限公司","address":"临沭县郑山镇驻地","lng":118.625965,"lat":34.951296,"industry":"文教、工美制造业","tags":["规上企业"],"description":"草柳编加工","output25":6628.522,"tax25":800.549234,"products":"","contact":""},
-  {"id":74,"name":"临沂金元丰新型建材有限公司","address":"临沭县经济开发区工贸路南侧","lng":null,"lat":null,"industry":"非金属矿物制品业","tags":["规上企业"],"description":"商品混凝土生产","output25":6539.808,"tax25":131.228324,"products":"","contact":""},
-  {"id":75,"name":"临沭县大阳工艺品有限公司","address":"临沭县郑山镇北沟头村","lng":null,"lat":null,"industry":"文教、工美制造业","tags":["规上企业"],"description":"柳编工艺品制造","output25":6404.8,"tax25":31.770342,"products":"","contact":""},
-  {"id":76,"name":"山东金德新材料有限公司","address":"临沭县兴福街777号","lng":118.58203,"lat":34.92164,"industry":"非金属矿物制品业","tags":["规上企业"],"description":"特种陶瓷制品制造","output25":6311.29,"tax25":40.849215,"products":"","contact":""},
-  {"id":77,"name":"瑞三（山东）新型材料科技有限公司","address":"临沭县经济开发区兴福街18号","lng":null,"lat":null,"industry":"化工化肥","tags":["规上企业"],"description":"热熔胶制造","output25":6263.4,"tax25":81.931988,"products":"","contact":""},
-  {"id":78,"name":"临沂万行工艺品有限公司","address":"临沭县郑山街道陡沟村225省道路西","lng":null,"lat":null,"industry":"家具制造业","tags":["规上企业"],"description":"木质家具制造","output25":6249.06,"tax25":0.871778,"products":"","contact":""},
-  {"id":79,"name":"临沭县精艺包装厂","address":"临沭县经济开发区兴大西街大韩庄村东","lng":118.599182,"lat":34.91594,"industry":"造纸和纸制品制造业","tags":["规上企业"],"description":"纸箱纸盒制造","output25":6011.8,"tax25":39.927903,"products":"","contact":""},
-  {"id":80,"name":"临沂鑫弘动力机械有限公司","address":"临沭县兴大西街与南古中心大街交汇处","lng":118.560818,"lat":34.91153,"industry":"机械、设备制造","tags":["规上企业"],"description":"园林机械配件制造","output25":5719.61,"tax25":45.097744,"products":"","contact":""},
-  {"id":81,"name":"临沂中大工艺品有限公司","address":"临沭县327国道以北","lng":118.654201,"lat":34.944858,"industry":"文教、工美制造业","tags":["规上企业"],"description":"工艺品制造","output25":4997.7,"tax25":119.261727,"products":"","contact":""},
-  {"id":82,"name":"山东震悦减震科技有限公司","address":"临沭县龙泉路78号","lng":118.614546,"lat":34.941939,"industry":"机械、设备制造","tags":["规上企业"],"description":"阻尼器制造","output25":4914.4,"tax25":36.842523,"products":"","contact":""},
-  {"id":83,"name":"临沂银东新材料有限公司","address":"临沭县郑山街道金牛路与兴大西街交汇向西50米路南","lng":118.572658,"lat":34.909895,"industry":"#N/A","tags":["规上企业"],"description":"硅溶胶生产","output25":4494.6,"tax25":522.216689,"products":"","contact":""},
-  {"id":84,"name":"临沭光大环保能源有限公司","address":"临沭县经济开发区朝阳街189号","lng":118.594,"lat":34.899,"industry":"新能源新材料","tags":["规上企业"],"description":"垃圾发电","output25":4469.24,"tax25":465.625166,"products":"","contact":""},
-  {"id":85,"name":"山东川盛液压科技有限公司","address":"临沭县经济开发区众创空间6号","lng":null,"lat":null,"industry":"机械、设备制造","tags":["规上企业"],"description":"液压零配件制造","output25":4407.1,"tax25":27.968696,"products":"","contact":""},
-  {"id":86,"name":"山东三禾机械科技有限公司","address":"临沭县常林西大街112号","lng":118.610175,"lat":34.923425,"industry":"机械、设备制造","tags":["规上企业"],"description":"农用机械报废拆解回收","output25":4180.251,"tax25":295.129811,"products":"","contact":""},
-  {"id":87,"name":"山东方圣新型材料有限公司","address":"临沭县郑山街道青云山路康顺工业园（陡沟村西310米）","lng":null,"lat":null,"industry":"橡胶和塑料制品","tags":["规上企业"],"description":"塑料管材制造","output25":4124.044,"tax25":47.267499,"products":"","contact":""},
-  {"id":88,"name":"临沭县国聚劳保用品有限公司","address":"临沭县327国道路北","lng":118.659904,"lat":34.943671,"industry":"纺织服装","tags":["规上企业"],"description":"印花布、覆膜布生产","output25":3868.5,"tax25":97.330697,"products":"","contact":""},
-  {"id":89,"name":"临沂陆祥工艺品有限公司","address":"临沭县郑山镇北沟头村东（特色工艺品园区）","lng":null,"lat":null,"industry":"文教、工美制造业","tags":["规上企业"],"description":"植物编织工艺品制造","output25":3791.1,"tax25":55.56283,"products":"","contact":""},
-  {"id":90,"name":"山东利鑫机械配件有限公司","address":"临沭县经济开发区朝阳街368号","lng":null,"lat":null,"industry":"机械、设备制造","tags":["规上企业"],"description":"机械配件加工","output25":3701.9,"tax25":57.106769,"products":"","contact":""},
-  {"id":91,"name":"临沂金凤祥食品有限公司","address":"临沭县郑山街道驻地（常林西大街）","lng":118.605125,"lat":34.93448,"industry":"食品","tags":["规上企业"],"description":"肉制品加工","output25":3661.2,"tax25":39.16549,"products":"","contact":""}
+  {
+    "id": 1,
+    "name": "山东盛合食品有限公司",
+    "address": "临沭县经济开发区青石路以西、工贸路以北交汇处",
+    "lng": 118.56412,
+    "lat": 34.930888,
+    "industry": "食品",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "禽类屠宰",
+    "output25": 386073.9,
+    "tax25": 1489.079877,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 2,
+    "name": "金沂蒙集团有限公司",
+    "address": "临沭县兴大西街99号",
+    "lng": 118.587537,
+    "lat": 34.914614,
+    "industry": "化工化肥",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "有机化学原料制造",
+    "output25": 360350.2,
+    "tax25": 2117.153483,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 3,
+    "name": "金正大生态工程集团股份有限公司",
+    "address": "临沭县经济开发区兴大西街19号",
+    "lng": 118.613807,
+    "lat": 34.912725,
+    "industry": "化工化肥",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "复混肥制造",
+    "output25": 334394.7,
+    "tax25": 6505.408456,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 4,
+    "name": "临沂金正阳管业有限公司",
+    "address": "临沭经济开发区兴福街（滨海路西首）",
+    "lng": 118.5873,
+    "lat": 34.923821,
+    "industry": "新能源新材料",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "钢管制造",
+    "output25": 265024.169,
+    "tax25": 613.117719,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 5,
+    "name": "山东金宝诚管业有限公司",
+    "address": "临沭县郑山街道常林西大街116号",
+    "lng": 118.600545,
+    "lat": 34.933073,
+    "industry": "新能源新材料",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "钢管制造",
+    "output25": 152853.996,
+    "tax25": 311.918452,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 6,
+    "name": "山东中泽凯能源有限公司",
+    "address": "临沭县正源路新天广场小区C号楼101",
+    "lng": null,
+    "lat": null,
+    "industry": "黑色金属冶炼和压延加工",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "无缝钢管生产",
+    "output25": 107898.83,
+    "tax25": 886.060391,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 7,
+    "name": "临沂瑞和食品有限公司",
+    "address": "临沭县郑山街道正持大道6号",
+    "lng": 118.573395,
+    "lat": 34.939873,
+    "industry": "食品",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "禽类屠宰制造",
+    "output25": 103920.863,
+    "tax25": 338.139599,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 8,
+    "name": "道依茨法尔机械有限公司",
+    "address": "临沭县经济开发区（山东常林高端装备制造产业园）",
+    "lng": 118.584575,
+    "lat": 34.932525,
+    "industry": "机械、设备制造",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "机械化农业及园艺机具制造",
+    "output25": 78351.7,
+    "tax25": 383.107044,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 9,
+    "name": "永冠新材料科技（山东）有限公司",
+    "address": "临沭县郑山街道兴业街888号",
+    "lng": 118.581098,
+    "lat": 34.925365,
+    "industry": "橡胶和塑料制品",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "塑料薄膜制造",
+    "output25": 59220.7,
+    "tax25": 223.246954,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 10,
+    "name": "山东山田新材科研有限公司",
+    "address": "临沭县泰安路中段",
+    "lng": 118.619207,
+    "lat": 34.890616,
+    "industry": "新能源新材料",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "电子专用材料制造",
+    "output25": 52842.76,
+    "tax25": 219.050556,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 11,
+    "name": "山东金沂蒙生态肥业有限公司",
+    "address": "临沭县郑山街道兴福街777号",
+    "lng": 118.58174,
+    "lat": 34.915407,
+    "industry": "化工化肥",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "复合肥复混肥生产",
+    "output25": 51166.3,
+    "tax25": 971.686512,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 12,
+    "name": "山东常林铸业有限公司",
+    "address": "临沭县常林西大街112号",
+    "lng": 118.609604,
+    "lat": 34.91626,
+    "industry": "机械、设备制造",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "黑色金属铸造",
+    "output25": 44247.679,
+    "tax25": 918.124592,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 13,
+    "name": "临沭佳坤能源材料有限公司",
+    "address": "临沭县经济开发区兴业街",
+    "lng": 118.578553,
+    "lat": 34.929102,
+    "industry": "新能源新材料",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "碳化硅微粉生产",
+    "output25": 38919.7,
+    "tax25": 427.590969,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 14,
+    "name": "临沂明亮金属材料有限公司",
+    "address": "临沭县常林西大街77号",
+    "lng": 118.595034,
+    "lat": 34.930889,
+    "industry": "新能源新材料",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "铝型材生产",
+    "output25": 33118.6,
+    "tax25": 49.214736,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 15,
+    "name": "山东中润液压机械有限公司",
+    "address": "临沭县常林西大街112号",
+    "lng": 118.611217,
+    "lat": 34.922839,
+    "industry": "机械、设备制造",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "液压件制造",
+    "output25": 32455.828,
+    "tax25": 451.146814,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 16,
+    "name": "山东三兴食品有限公司",
+    "address": "临沭县经济开发区青石路南首",
+    "lng": 118.567175,
+    "lat": 34.892308,
+    "industry": "食品",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "脱水蒜片制造",
+    "output25": 32283.2,
+    "tax25": 1088.800509,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 17,
+    "name": "临沂市金明寓建筑科技有限公司",
+    "address": "临沭县滨海西街西首",
+    "lng": 118.569636,
+    "lat": 34.924287,
+    "industry": "机械、设备制造",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "金属结构制造",
+    "output25": 32041.5,
+    "tax25": 264.911276,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 18,
+    "name": "临沂金朗化工有限公司",
+    "address": "临沭县经济开发区兴大西街19号",
+    "lng": 118.613807,
+    "lat": 34.912725,
+    "industry": "化工化肥",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "化学农药制造",
+    "output25": 31900.18,
+    "tax25": 629.90145,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 19,
+    "name": "力士德工程机械股份有限公司",
+    "address": "临沭县常林西大街112号",
+    "lng": 118.610175,
+    "lat": 34.923425,
+    "industry": "机械、设备制造",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "挖掘机制造",
+    "output25": 29994.1,
+    "tax25": 725.102759,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 20,
+    "name": "山东戴克新材料有限公司",
+    "address": "临沭县经济开发区青石路东侧",
+    "lng": 118.567202,
+    "lat": 34.913206,
+    "industry": "化工化肥",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "有机化学原料制造",
+    "output25": 27795.013,
+    "tax25": 1661.478102,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 21,
+    "name": "山东齐丰农业科技有限公司",
+    "address": "临沭县青石路与广场街交叉口东360米",
+    "lng": 118.569921,
+    "lat": 34.905478,
+    "industry": "化工化肥",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "复混肥料生产",
+    "output25": 27465.344,
+    "tax25": 563.975312,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 22,
+    "name": "临沭县华盛化工有限公司",
+    "address": "临沭县经济开发区兴福街西首",
+    "lng": 118.575425,
+    "lat": 34.916885,
+    "industry": "化工化肥",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "有机化学原料制造",
+    "output25": 27107.3,
+    "tax25": 1625.92341,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 23,
+    "name": "临沂市科翰硅制品有限公司",
+    "address": "临沭县经济开发区兴大西街与金牛路交汇处西50米路南",
+    "lng": 118.572225,
+    "lat": 34.909775,
+    "industry": "化工化肥",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "硅溶胶生产",
+    "output25": 25996.21,
+    "tax25": 183.277756,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 24,
+    "name": "临沭中裕燃气有限公司",
+    "address": "临沭县经济开发区兴业街",
+    "lng": 118.574314,
+    "lat": 34.92875,
+    "industry": "电力、热力、燃气生产和供应",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "天然气供应",
+    "output25": 25104.38,
+    "tax25": 1804.704422,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 25,
+    "name": "山东艺达环保科技有限公司",
+    "address": "临沭县经济开发区金兴路6号",
+    "lng": 118.598225,
+    "lat": 34.915975,
+    "industry": "造纸和纸制品制造业",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "纸箱制造",
+    "output25": 24599.747,
+    "tax25": 150.136201,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 26,
+    "name": "山东中新农业发展有限公司",
+    "address": "临沭县兴福街9号",
+    "lng": 118.578705,
+    "lat": 34.922368,
+    "industry": "化工化肥",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "有机肥制造",
+    "output25": 22926.1,
+    "tax25": 55.640627,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 27,
+    "name": "临沂顺运丰金属制品有限公司",
+    "address": "临沭县滨海路西首1号",
+    "lng": 118.57989,
+    "lat": 34.92569,
+    "industry": "新能源新材料",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "合金钢管制造",
+    "output25": 22877.878,
+    "tax25": 60.987226,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 28,
+    "name": "山东信科环化有限责任公司",
+    "address": "临沭县城西工业区",
+    "lng": 118.582709,
+    "lat": 34.903053,
+    "industry": "化工化肥",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "无机盐制造",
+    "output25": 22394.1,
+    "tax25": 488.388122,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 29,
+    "name": "邦弗特（山东）新材料有限公司",
+    "address": "临沭县青石路与兴大西街交汇处",
+    "lng": 118.569543,
+    "lat": 34.907842,
+    "industry": "化工化肥",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "树脂及涂料生产",
+    "output25": 21259.665,
+    "tax25": 731.602047,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 30,
+    "name": "临沂鹏科金属科技有限公司",
+    "address": "临沭县经济开发区化工园区朝阳街西首",
+    "lng": 118.575308,
+    "lat": 34.901641,
+    "industry": "化工化肥",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "催化剂生产",
+    "output25": 20630.98,
+    "tax25": 396.744077,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 31,
+    "name": "山东金秋园田生物科技有限公司",
+    "address": "临沭县经济开发区（具体门牌待核实）",
+    "lng": null,
+    "lat": null,
+    "industry": "化工化肥",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "肥料制造",
+    "output25": 20358.6,
+    "tax25": 75.377339,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 32,
+    "name": "山东万华塑编有限公司",
+    "address": "临沭县经济开发区兴业街与金水路交汇处西100米",
+    "lng": 118.5828,
+    "lat": 34.928088,
+    "industry": "新能源新材料",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "塑料丝绳及编织品制造",
+    "output25": 19403.2,
+    "tax25": 326.673698,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 33,
+    "name": "山东省保利来日化科技有限公司",
+    "address": "临沭县朝阳街西段路南",
+    "lng": 118.579673,
+    "lat": 34.899086,
+    "industry": "化工化肥",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "气雾杀虫剂制造",
+    "output25": 19251.08,
+    "tax25": 187.281674,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 34,
+    "name": "山东科翰硅源新材料有限公司",
+    "address": "临沭县兴大西街南侧",
+    "lng": 118.572321,
+    "lat": 34.908461,
+    "industry": "化工化肥",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "电子元器件辅助材料制造",
+    "output25": 18886.94,
+    "tax25": 1310.997374,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 35,
+    "name": "山东兴大食品集团有限公司",
+    "address": "临沭县兴大东街9号",
+    "lng": 118.603881,
+    "lat": 34.913398,
+    "industry": "食品",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "脱水蔬菜生产",
+    "output25": 18768.601,
+    "tax25": 1285.797175,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 36,
+    "name": "临沂市中奥食品有限公司",
+    "address": "临沭县经济开发区滨海西街",
+    "lng": 118.599844,
+    "lat": 34.916912,
+    "industry": "食品",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "鸡鸭鹅屠宰加工",
+    "output25": 18589.6,
+    "tax25": 75.461827,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 37,
+    "name": "临沭奥德燃气有限公司",
+    "address": "临沭县郑山镇郑山街",
+    "lng": 118.614096,
+    "lat": 34.946312,
+    "industry": "电力、热力、燃气生产和供应",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "天然气生产和供应业",
+    "output25": 18442.2,
+    "tax25": 559.32582,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 38,
+    "name": "临沭县供热服务有限公司",
+    "address": "临沭县经济开发区青云山路南首1号",
+    "lng": 118.615475,
+    "lat": 34.897875,
+    "industry": "电力、热力、燃气生产和供应",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "热电联产",
+    "output25": 18064.122,
+    "tax25": 1012.350884,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 39,
+    "name": "山东正为新材料科技有限公司",
+    "address": "临沭县经济开发区青石路9号",
+    "lng": 118.567062,
+    "lat": 34.91947,
+    "industry": "化工化肥",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "硅酮胶制造",
+    "output25": 18048.62,
+    "tax25": 181.973471,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 40,
+    "name": "山东戴克生物科技有限公司",
+    "address": "临沭县经济开发区朝阳街",
+    "lng": 118.595837,
+    "lat": 34.899375,
+    "industry": "化工化肥",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "咪唑及衍生物生产",
+    "output25": 17198.1,
+    "tax25": 843.192919,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 41,
+    "name": "临沭县顺康食品有限公司",
+    "address": "临沭县金兴路与兴大西街交叉口北180米",
+    "lng": 118.598741,
+    "lat": 34.91388,
+    "industry": "食品",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "生猪屠宰",
+    "output25": 16880.367,
+    "tax25": 114.840657,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 42,
+    "name": "临沂鲁美达工艺品有限公司",
+    "address": "临沭县特色工艺品园区",
+    "lng": 118.657315,
+    "lat": 34.946041,
+    "industry": "文教、工美制造业",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "编织工艺品制造",
+    "output25": 16721.8,
+    "tax25": 310.067974,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 43,
+    "name": "临沂森湖彩化科技有限公司",
+    "address": "临沭县经济开发区青石路与兴大西街交汇处东南350米",
+    "lng": 118.571025,
+    "lat": 34.906575,
+    "industry": "化工化肥",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "颜料制造",
+    "output25": 16278.806,
+    "tax25": 740.748575,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 44,
+    "name": "百事食品（山东）有限公司",
+    "address": "临沭县经济开发区正持大道1号",
+    "lng": 118.569575,
+    "lat": 34.941375,
+    "industry": "食品",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "薯片生产",
+    "output25": 15433.174,
+    "tax25": 379.294154,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 45,
+    "name": "临沭晴朗工艺品有限公司",
+    "address": "临沭县郑山街道北沟头村",
+    "lng": 118.658577,
+    "lat": 34.943348,
+    "industry": "文教、工美制造业",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "天然植物纤维编织",
+    "output25": 14967.3,
+    "tax25": 412.206222,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 46,
+    "name": "山东丰倍得生物科技有限公司",
+    "address": "临沭县经济开发区朝阳街与青云山路交汇处",
+    "lng": 118.6159,
+    "lat": 34.89985,
+    "industry": "化工化肥",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "叶面肥生产",
+    "output25": 13355.11,
+    "tax25": 251.252065,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 47,
+    "name": "山东福瑞达生物科技有限公司",
+    "address": "临沭县经济开发区兴福街789号",
+    "lng": 118.589129,
+    "lat": 34.921153,
+    "industry": "化工化肥",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "生物防腐剂制造",
+    "output25": 13024.493,
+    "tax25": 604.979439,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 48,
+    "name": "山东百世通管业有限公司",
+    "address": "临沭县郑山街道兴业街与金水路交汇西200米",
+    "lng": 118.580668,
+    "lat": 34.92888,
+    "industry": "橡胶和塑料制品",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "PE管材制造",
+    "output25": 12146.9,
+    "tax25": 123.341783,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 49,
+    "name": "山东大茂生态肥业有限公司",
+    "address": "临沭县南环街与青石路交汇处",
+    "lng": 118.567664,
+    "lat": 34.90545,
+    "industry": "化工化肥",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "化肥生产",
+    "output25": 10364.7,
+    "tax25": 46.218259,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 50,
+    "name": "山东中临钢结构工程有限公司",
+    "address": "临沭县常林西大街与腾飞路交叉口东北200米",
+    "lng": 118.605682,
+    "lat": 34.9324,
+    "industry": "机械、设备制造",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "金属结构制造",
+    "output25": 10227.24,
+    "tax25": 48.607617,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 51,
+    "name": "临沭多多塑料制品有限公司",
+    "address": "临沭县经济开发区大韩庄村东",
+    "lng": 118.600575,
+    "lat": 34.914764,
+    "industry": "新能源新材料",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "塑编布加工",
+    "output25": 10159.27,
+    "tax25": 121.33858,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 52,
+    "name": "山东聚乐新材料科技有限公司",
+    "address": "临沭县经济开发区朝阳街77号",
+    "lng": 118.592664,
+    "lat": 34.899778,
+    "industry": "化工化肥",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "润滑剂制造",
+    "output25": 10146.597,
+    "tax25": 314.410255,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 53,
+    "name": "富朗（中国）生物科技有限公司",
+    "address": "临沭县经济开发区兴大西街19号",
+    "lng": 118.613807,
+    "lat": 34.912725,
+    "industry": "化工化肥",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "有机肥制造",
+    "output25": 9819.832,
+    "tax25": 191.125582,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 54,
+    "name": "山东米娅文化用品有限公司",
+    "address": "临沭县经济开发区兴业街与金茂路交汇处",
+    "lng": 118.589352,
+    "lat": 34.927459,
+    "industry": "化工化肥",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "工艺美术颜料制造",
+    "output25": 9498.3,
+    "tax25": 368.466047,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 55,
+    "name": "临沂金铭工程科技有限公司",
+    "address": "临沭县经济开发区常林西大街111号",
+    "lng": 118.586101,
+    "lat": 34.926825,
+    "industry": "机械、设备制造",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "钢结构加工",
+    "output25": 9158.3,
+    "tax25": 101.985234,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 56,
+    "name": "山东卡特重工机械有限公司",
+    "address": "临沭县经济开发区兴大西街",
+    "lng": 118.606154,
+    "lat": 34.910434,
+    "industry": "机械、设备制造",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "装载机制造",
+    "output25": 9033.8,
+    "tax25": 330.458969,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 57,
+    "name": "临沭县益兴供汽维修服务有限公司",
+    "address": "临沭县经济开发区兴业街众创空间",
+    "lng": 118.586101,
+    "lat": 34.926825,
+    "industry": "电力、热力、燃气生产和供应",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "热力生产和供应",
+    "output25": 8880.5,
+    "tax25": 21.860971,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 58,
+    "name": "临沂照兴工艺品有限公司",
+    "address": "临沭县327国道以北（特色工艺品园区）",
+    "lng": 118.657492,
+    "lat": 34.944194,
+    "industry": "文教、工美制造业",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "植物纤维工艺品制造",
+    "output25": 8791.21,
+    "tax25": 518.370326,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 59,
+    "name": "山东沂蒙老区酒业有限公司",
+    "address": "临沭县城西工业园",
+    "lng": 118.558165,
+    "lat": 34.906091,
+    "industry": "食品",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "白酒生产",
+    "output25": 8697.839,
+    "tax25": 4002.099543,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 60,
+    "name": "山东海佑福瑞达制药有限公司",
+    "address": "临沭县郑山街道兴福街666号",
+    "lng": 118.589631,
+    "lat": 34.917461,
+    "industry": "化工化肥",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "原料药生产",
+    "output25": 8613.737,
+    "tax25": 268.519118,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 61,
+    "name": "山东双俊机械设备制造有限公司",
+    "address": "临沭县经济开发区常林西大街以南、金茂路以西1号楼101",
+    "lng": 118.592806,
+    "lat": 34.931177,
+    "industry": "#N/A",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "金属加工机械制造",
+    "output25": 8377.7,
+    "tax25": 30.097214,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 62,
+    "name": "君泽精密机械（山东）有限公司",
+    "address": "临沭县常林西大街112号",
+    "lng": 118.607999,
+    "lat": 34.923351,
+    "industry": "机械、设备制造",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "液压动力机械元件制造",
+    "output25": 8241.473,
+    "tax25": 136.487671,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 63,
+    "name": "临沂格莱普园林机械有限公司",
+    "address": "临沭经济开发区常林西大街与金茂路交汇处向西300米",
+    "lng": 118.589191,
+    "lat": 34.931675,
+    "industry": "机械、设备制造",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "园林机械制造",
+    "output25": 8191.535,
+    "tax25": 83.840243,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 64,
+    "name": "山东蓝固新材料科技有限公司",
+    "address": "临沭县经济开发区兴福街18号",
+    "lng": null,
+    "lat": null,
+    "industry": "化工化肥",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "硅酮胶制造",
+    "output25": 7845.173,
+    "tax25": 114.141614,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 65,
+    "name": "山东永鑫搪瓷有限公司",
+    "address": "临沭县常林西大街",
+    "lng": null,
+    "lat": null,
+    "industry": "文教、工美制造业",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "搪瓷工艺品制造",
+    "output25": 7572.9,
+    "tax25": 238.084683,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 66,
+    "name": "临沂新宝城钢结构有限公司",
+    "address": "临沭县郑山街道常林大街103号",
+    "lng": 118.597208,
+    "lat": 34.9318,
+    "industry": "黑色金属冶炼和压延加工",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "金属结构制造",
+    "output25": 7568.615,
+    "tax25": 194.588009,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 67,
+    "name": "山东华诺日化有限公司",
+    "address": "临沭县经济开发区化工产业园（兴大西街西段）",
+    "lng": 118.595498,
+    "lat": 34.91285,
+    "industry": "化工化肥",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "肥皂制造",
+    "output25": 7523.3,
+    "tax25": 59.201261,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 68,
+    "name": "临沭县正大食品有限公司",
+    "address": "临沭县郑山街道驻地（原郑山镇驻地）",
+    "lng": 118.604375,
+    "lat": 34.936425,
+    "industry": "食品",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "牲畜屠宰",
+    "output25": 7443.06,
+    "tax25": 34.472183,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 69,
+    "name": "山东光汉新材料有限公司",
+    "address": "临沭县经济开发区兴福街18号",
+    "lng": null,
+    "lat": null,
+    "industry": "化工化肥",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "涂料制造",
+    "output25": 7358.1,
+    "tax25": 268.2174,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 70,
+    "name": "山东贯天下生物科技有限公司",
+    "address": "临沭经济开发区兴福街1号",
+    "lng": 118.592654,
+    "lat": 34.919079,
+    "industry": "食品",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "保健食品制造",
+    "output25": 7330.25,
+    "tax25": 205.496977,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 71,
+    "name": "山东东泰包装有限公司",
+    "address": "临沭县金柳路与兴大西街交叉口南280米",
+    "lng": 118.611759,
+    "lat": 34.908825,
+    "industry": "造纸和纸制品制造业",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "纸箱纸盒制造",
+    "output25": 6839.673,
+    "tax25": 70.823811,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 72,
+    "name": "隆固生物科技有限公司",
+    "address": "临沭县经济开发区兴大西街119号",
+    "lng": 118.569813,
+    "lat": 34.910327,
+    "industry": "化工化肥",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "有机化学原料制造",
+    "output25": 6750.1,
+    "tax25": 193.61442,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 73,
+    "name": "临沭美艺工艺品有限公司",
+    "address": "临沭县郑山镇驻地",
+    "lng": 118.625965,
+    "lat": 34.951296,
+    "industry": "文教、工美制造业",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "草柳编加工",
+    "output25": 6628.522,
+    "tax25": 800.549234,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 74,
+    "name": "临沂金元丰新型建材有限公司",
+    "address": "临沭县经济开发区工贸路南侧",
+    "lng": null,
+    "lat": null,
+    "industry": "非金属矿物制品业",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "商品混凝土生产",
+    "output25": 6539.808,
+    "tax25": 131.228324,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 75,
+    "name": "临沭县大阳工艺品有限公司",
+    "address": "临沭县郑山镇北沟头村",
+    "lng": null,
+    "lat": null,
+    "industry": "文教、工美制造业",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "柳编工艺品制造",
+    "output25": 6404.8,
+    "tax25": 31.770342,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 76,
+    "name": "山东金德新材料有限公司",
+    "address": "临沭县兴福街777号",
+    "lng": 118.58203,
+    "lat": 34.92164,
+    "industry": "非金属矿物制品业",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "特种陶瓷制品制造",
+    "output25": 6311.29,
+    "tax25": 40.849215,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 77,
+    "name": "瑞三（山东）新型材料科技有限公司",
+    "address": "临沭县经济开发区兴福街18号",
+    "lng": null,
+    "lat": null,
+    "industry": "化工化肥",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "热熔胶制造",
+    "output25": 6263.4,
+    "tax25": 81.931988,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 78,
+    "name": "临沂万行工艺品有限公司",
+    "address": "临沭县郑山街道陡沟村225省道路西",
+    "lng": null,
+    "lat": null,
+    "industry": "家具制造业",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "木质家具制造",
+    "output25": 6249.06,
+    "tax25": 0.871778,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 79,
+    "name": "临沭县精艺包装厂",
+    "address": "临沭县经济开发区兴大西街大韩庄村东",
+    "lng": 118.599182,
+    "lat": 34.91594,
+    "industry": "造纸和纸制品制造业",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "纸箱纸盒制造",
+    "output25": 6011.8,
+    "tax25": 39.927903,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 80,
+    "name": "临沂鑫弘动力机械有限公司",
+    "address": "临沭县兴大西街与南古中心大街交汇处",
+    "lng": 118.560818,
+    "lat": 34.91153,
+    "industry": "机械、设备制造",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "园林机械配件制造",
+    "output25": 5719.61,
+    "tax25": 45.097744,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 81,
+    "name": "临沂中大工艺品有限公司",
+    "address": "临沭县327国道以北",
+    "lng": 118.654201,
+    "lat": 34.944858,
+    "industry": "文教、工美制造业",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "工艺品制造",
+    "output25": 4997.7,
+    "tax25": 119.261727,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 82,
+    "name": "山东震悦减震科技有限公司",
+    "address": "临沭县龙泉路78号",
+    "lng": 118.614546,
+    "lat": 34.941939,
+    "industry": "机械、设备制造",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "阻尼器制造",
+    "output25": 4914.4,
+    "tax25": 36.842523,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 83,
+    "name": "临沂银东新材料有限公司",
+    "address": "临沭县郑山街道金牛路与兴大西街交汇向西50米路南",
+    "lng": 118.572658,
+    "lat": 34.909895,
+    "industry": "#N/A",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "硅溶胶生产",
+    "output25": 4494.6,
+    "tax25": 522.216689,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 84,
+    "name": "临沭光大环保能源有限公司",
+    "address": "临沭县经济开发区朝阳街189号",
+    "lng": 118.594,
+    "lat": 34.899,
+    "industry": "新能源新材料",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "垃圾发电",
+    "output25": 4469.24,
+    "tax25": 465.625166,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 85,
+    "name": "山东川盛液压科技有限公司",
+    "address": "临沭县经济开发区众创空间6号",
+    "lng": null,
+    "lat": null,
+    "industry": "机械、设备制造",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "液压零配件制造",
+    "output25": 4407.1,
+    "tax25": 27.968696,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 86,
+    "name": "山东三禾机械科技有限公司",
+    "address": "临沭县常林西大街112号",
+    "lng": 118.610175,
+    "lat": 34.923425,
+    "industry": "机械、设备制造",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "农用机械报废拆解回收",
+    "output25": 4180.251,
+    "tax25": 295.129811,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 87,
+    "name": "山东方圣新型材料有限公司",
+    "address": "临沭县郑山街道青云山路康顺工业园（陡沟村西310米）",
+    "lng": null,
+    "lat": null,
+    "industry": "橡胶和塑料制品",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "塑料管材制造",
+    "output25": 4124.044,
+    "tax25": 47.267499,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 88,
+    "name": "临沭县国聚劳保用品有限公司",
+    "address": "临沭县327国道路北",
+    "lng": 118.659904,
+    "lat": 34.943671,
+    "industry": "纺织服装",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "印花布、覆膜布生产",
+    "output25": 3868.5,
+    "tax25": 97.330697,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 89,
+    "name": "临沂陆祥工艺品有限公司",
+    "address": "临沭县郑山镇北沟头村东（特色工艺品园区）",
+    "lng": null,
+    "lat": null,
+    "industry": "文教、工美制造业",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "植物编织工艺品制造",
+    "output25": 3791.1,
+    "tax25": 55.56283,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 90,
+    "name": "山东利鑫机械配件有限公司",
+    "address": "临沭县经济开发区朝阳街368号",
+    "lng": null,
+    "lat": null,
+    "industry": "机械、设备制造",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "机械配件加工",
+    "output25": 3701.9,
+    "tax25": 57.106769,
+    "products": "",
+    "contact": ""
+  },
+  {
+    "id": 91,
+    "name": "临沂金凤祥食品有限公司",
+    "address": "临沭县郑山街道驻地（常林西大街）",
+    "lng": 118.605125,
+    "lat": 34.93448,
+    "industry": "食品",
+    "tags": [
+      "规上企业"
+    ],
+    "description": "肉制品加工",
+    "output25": 3661.2,
+    "tax25": 39.16549,
+    "products": "",
+    "contact": ""
+  }
 ]
